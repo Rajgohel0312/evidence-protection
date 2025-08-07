@@ -1,0 +1,17 @@
+[
+  {
+    "username": "admin",
+    "password": "admin123",
+    "role": "Admin"
+  },
+  {
+    "username": "forensic",
+    "password": "forensic123",
+    "role": "ForensicStaff"
+  },
+  {
+    "username": "police",
+    "password": "police123",
+    "role": "Police"
+  }
+]
